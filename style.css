@@ -1,0 +1,416 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f8fc;
+    color: #263445;
+    line-height: 1.6;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #dce5ee;
+    margin: 25px 0;
+}
+
+section {
+    padding: 45px 8%;
+    scroll-margin-top: 20px;
+}
+
+h1, h2, h3 {
+    color: #145da0;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background-color: #1261a0;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    color: white;
+    font-size: 35px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #e6f2ff;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    background-color: #084b83;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    font-weight: bold;
+    display: inline-block;
+    padding: 5px;
+}
+
+nav a:hover {
+    color: #a8dcff;
+}
+
+
+/* =========================
+   HOME / DASHBOARD
+========================= */
+
+#home {
+    text-align: center;
+}
+
+#home h2 {
+    margin-bottom: 20px;
+}
+
+#home > div {
+    display: inline-block;
+    background-color: white;
+    width: 22%;
+    min-width: 180px;
+    margin: 10px;
+    padding: 25px 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    border-bottom: 4px solid #1685d5;
+}
+
+#home h3 {
+    font-size: 18px;
+}
+
+#home > div p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1261a0;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+button,
+#home a {
+    display: inline-block;
+    background-color: #1261a0;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+button:hover,
+#home a:hover {
+    background-color: #084b83;
+}
+
+
+/* =========================
+   SERVICES
+========================= */
+
+#services {
+    background-color: #eaf4fc;
+    text-align: center;
+}
+
+#services article {
+    display: inline-block;
+    vertical-align: top;
+    background-color: white;
+    width: 22%;
+    min-width: 210px;
+    margin: 10px;
+    padding: 25px 18px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+#services article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+#services article p:nth-of-type(2) {
+    color: #1261a0;
+    font-weight: bold;
+}
+
+#services article a {
+    display: inline-block;
+    background-color: #1261a0;
+    color: white;
+    padding: 9px 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+#services article a:hover {
+    background-color: #084b83;
+}
+
+
+/* =========================
+   ORDER FORM
+========================= */
+
+#booking {
+    background-color: white;
+}
+
+#booking form {
+    max-width: 700px;
+    margin: auto;
+    background-color: #f8fbff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+label {
+    display: inline-block;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #263445;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd8e5;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin-bottom: 5px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1685d5;
+    box-shadow: 0 0 5px rgba(22, 133, 213, 0.25);
+}
+
+textarea {
+    resize: vertical;
+}
+
+#booking form p {
+    background-color: #e2f2ff;
+    padding: 15px;
+    border-radius: 6px;
+    color: #145da0;
+}
+
+#booking button {
+    width: 100%;
+}
+
+#booking button[type="reset"] {
+    background-color: #64748b;
+}
+
+#booking button[type="reset"]:hover {
+    background-color: #475569;
+}
+
+
+/* =========================
+   ORDER CONFIRMATION
+========================= */
+
+#confirmation {
+    background-color: #eaf4fc;
+}
+
+#confirmation > p {
+    text-align: center;
+}
+
+#confirmation {
+    text-align: center;
+}
+
+
+/* =========================
+   ORDER MANAGEMENT
+========================= */
+
+#records {
+    background-color: #f4f8fc;
+}
+
+#records input,
+#records select {
+    max-width: 350px;
+    margin: 10px 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: white;
+}
+
+th {
+    background-color: #1261a0;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #dce5ee;
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #edf5fc;
+}
+
+tr:hover {
+    background-color: #dceeff;
+}
+
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+#about {
+    text-align: center;
+    background-color: white;
+}
+
+#about p {
+    max-width: 750px;
+    margin: 10px auto;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #084b83;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 30px 5%;
+    }
+
+    #home > div {
+        width: 42%;
+    }
+
+    #services article {
+        width: 42%;
+    }
+
+    #booking form {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    #home > div,
+    #services article {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    #booking form {
+        padding: 15px;
+    }
+
+    button {
+        width: 100%;
+    }
+}

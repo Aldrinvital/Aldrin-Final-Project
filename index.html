@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WashWise - Laundry Service Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>WashWise</h1>
+        <p>Laundry Service Management System</p>
+
+        <!-- NAVIGATION -->
+        <nav>
+            <a href="#home">Home</a> |
+            <a href="#services">Services</a> |
+            <a href="#booking">Place Order</a> |
+            <a href="#confirmation">Confirmation</a> |
+            <a href="#records">Manage Orders</a> |
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- HOME / DASHBOARD -->
+    <section id="home">
+        <h2>Welcome to WashWise!</h2>
+        <p>Your trusted laundry service management system.</p>
+
+        <a href="#booking">Place New Order</a>
+
+        <h2>Dashboard Overview</h2>
+
+        <div>
+            <h3>Total Orders</h3>
+            <p>0</p>
+        </div>
+
+        <div>
+            <h3>Pending Orders</h3>
+            <p>0</p>
+        </div>
+
+        <div>
+            <h3>Processing Orders</h3>
+            <p>0</p>
+        </div>
+
+        <div>
+            <h3>Completed Orders</h3>
+            <p>0</p>
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <h2>Our Laundry Services</h2>
+        <p>Choose the best laundry service for your clothes.</p>
+
+        <article>
+            <h3>Wash and Dry</h3>
+            <p>Washing and drying your clothes.</p>
+            <p>Price: ₱35 per kg</p>
+            <a href="#booking">Choose Service</a>
+        </article>
+
+        <article>
+            <h3>Wash, Dry and Fold</h3>
+            <p>Complete laundry service with folding.</p>
+            <p>Price: ₱45 per kg</p>
+            <a href="#booking">Choose Service</a>
+        </article>
+
+        <article>
+            <h3>Ironing</h3>
+            <p>Professional ironing for your clothes.</p>
+            <p>Price: ₱25 per kg</p>
+            <a href="#booking">Choose Service</a>
+        </article>
+
+        <article>
+            <h3>Premium Laundry</h3>
+            <p>Special care for delicate clothing.</p>
+            <p>Price: ₱60 per kg</p>
+            <a href="#booking">Choose Service</a>
+        </article>
+    </section>
+
+    <hr>
+
+    <!-- ORDER FORM -->
+    <section id="booking">
+        <h2>Place Your Laundry Order</h2>
+        <p>Fill out the form to submit your laundry order.</p>
+
+        <form id="orderForm">
+
+            <label for="customerName">Customer Name:</label><br>
+            <input type="text" id="customerName"
+                name="customerName" required><br><br>
+
+            <label for="phone">Contact Number:</label><br>
+            <input type="tel" id="phone"
+                name="phone" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email"
+                name="email" required><br><br>
+
+            <label for="service">Select Laundry Service:</label><br>
+            <select id="service" name="service" required>
+                <option value="">Choose Service</option>
+                <option value="35">Wash and Dry - ₱35/kg</option>
+                <option value="45">Wash, Dry and Fold - ₱45/kg</option>
+                <option value="25">Ironing - ₱25/kg</option>
+                <option value="60">Premium Laundry - ₱60/kg</option>
+            </select><br><br>
+
+            <label for="weight">Laundry Weight (kg):</label><br>
+            <input type="number" id="weight"
+                name="weight" min="0.1" step="0.1" required><br><br>
+
+            <label for="pickupDate">Pickup Date:</label><br>
+            <input type="date" id="pickupDate"
+                name="pickupDate" required><br><br>
+
+            <label for="notes">Additional Instructions:</label><br>
+            <textarea id="notes" name="notes"
+                rows="4" cols="40"></textarea><br><br>
+
+            <p><strong>Estimated Total: ₱0.00</strong></p>
+
+            <button type="submit">Submit Laundry Order</button>
+            <button type="reset">Clear Form</button>
+
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ORDER CONFIRMATION -->
+    <section id="confirmation">
+        <h2>Order Confirmation</h2>
+
+        <p>Order Number: Not Available</p>
+        <p>Customer Name: Not Available</p>
+        <p>Selected Service: Not Available</p>
+        <p>Laundry Weight: Not Available</p>
+        <p>Total Amount: ₱0.00</p>
+        <p>Order Status: Pending</p>
+    </section>
+
+    <hr>
+
+    <!-- ORDER MANAGEMENT -->
+    <section id="records">
+        <h2>Laundry Order Management</h2>
+
+        <label for="searchOrder">Search Order:</label>
+        <input type="search" id="searchOrder"
+            placeholder="Search customer or order number">
+
+        <label for="filterStatus">Filter Status:</label>
+        <select id="filterStatus">
+            <option value="">All Status</option>
+            <option value="Pending">Pending</option>
+            <option value="Processing">Processing</option>
+            <option value="Completed">Completed</option>
+            <option value="Cancelled">Cancelled</option>
+        </select>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Customer Name</th>
+                    <th>Service</th>
+                    <th>Weight</th>
+                    <th>Total</th>
+                    <th>Pickup Date</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td colspan="8">No laundry orders available.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About WashWise</h2>
+
+        <p>
+            WashWise is a Laundry Service Management System
+            designed to make laundry ordering and management easier.
+            Customers can select services, submit laundry orders,
+            and monitor their laundry status.
+        </p>
+
+        <h3>Contact Information</h3>
+        <p>Email: washwise@example.com</p>
+        <p>Phone: 0912-345-6789</p>
+        <p>Operating Hours: Monday - Saturday, 8:00 AM - 6:00 PM</p>
+    </section>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            &copy; 2026 WashWise Laundry Service Management System.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
